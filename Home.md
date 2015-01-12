@@ -1,0 +1,7 @@
+Welcome to the crazybricks wiki!
+
+Some images of the CrazyBricks game in action.
+
+![Easy level](https://raw.githubusercontent.com/pgalves/crazybricks/master/docs/easylevel.png)
+
+![Hard Level](https://raw.githubusercontent.com/pgalves/crazybricks/master/docs/hardlevel.png)
